@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "timestamp": 1768789733039,
+    "git": {
+      "branch": null,
+      "commit": null
+    }
+  },
+  "data": {
+    "frameworks": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "dir_path": "C:\\Users\\kvnzl\\OneDrive\\Escritorio\\VitalFarma"
+      }
+    ],
+    "commands": {
+      "test": {
+        "firstExecuted": true
+      }
+    }
+  }
+}
